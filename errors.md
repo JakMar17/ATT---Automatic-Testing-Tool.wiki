@@ -1,4 +1,3 @@
-# Errors in ATT
 ## Error numbers (exit statuses)
 
 | Error number | What it is |
