@@ -1,2 +1,4 @@
-__ATT - Automatic Testing Tool__
+
+***
+__ATT - Automatic Testing Tool__\
 Jakob Marušič © 2019
