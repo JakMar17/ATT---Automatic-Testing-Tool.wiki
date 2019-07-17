@@ -67,4 +67,4 @@ At this time those are supported languages in ATT (with their argument code)
 | C | ```c``` | ```att Program -l c``` | - |
 
 ## Examples
-Refere to [Examples](Examples.md).
+Refere to [Examples](https://raw.githubusercontent.com/wiki/JakMar17/ATT---Automatic-Testing-Tool/Examples).
