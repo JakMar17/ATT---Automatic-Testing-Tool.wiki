@@ -1,3 +1,11 @@
+- [Base case](#Base-case)
+- [Base case, different language](#Base-case-different-language)
+- [Base case, different timeout value](#Base-case-different-timeout-value)
+- [Base case, emoji disabled](#Base-case-emoji-disabled)
+- [Base case, showing time per test case](#Base-case-showing-time-per-test-case)
+- [Compile with warnings](#Compile-with-warnings)
+- [Source code is in other directory](#Source-code-is-in-other-directory)
+
 ## Base case
 Tested program and ATT are in "." directory, input data and test cases are in default locations (_input data: ./input test cases: ./testCases_). Source code is written in default language (_Java_) and it is called _Program.java_.
 
