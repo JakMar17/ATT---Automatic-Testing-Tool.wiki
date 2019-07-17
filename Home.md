@@ -7,4 +7,7 @@ Wiki is devided into 3 main parts:
 * __ATT in future__ - what do we want to add to ATT (with your help)
 
 ## Using ATT
-ATT can be used and developed under __GNU General Public License v3.0__. For more informations read our [LICENSE.md](LICENSE.MD).
+ATT can be used and developed under __GNU General Public License v3.0__. For more informations read our [LICENSE.md](https://github.com/JakMar17/ATT---Automatic-Testing-Tool/blob/master/LICENSE.md).
+
+## Contributing
+Read our CONTRIBUTING.md file.
