@@ -59,7 +59,7 @@ Supported arguments:
 | -times | Show time | _Show time per test case_ | -times
 
 ### Supported languages ```-l```
-At this time those are supported languages in ATT (with there argument code)
+At this time those are supported languages in ATT (with their argument code)
 
 | Language | Code | Example | Notes |
 |:--------:|:----:|:-------:|-------|
