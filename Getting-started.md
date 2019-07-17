@@ -1,3 +1,13 @@
+- [1) Install script on local PC](#1-Install-script-on-local-PC)
+  - [Forking GitHub repository (prefered way)](#Forking-GitHub-repository-prefered-way)
+  - [Downloading .zip file](#Downloading-zip-file)
+- [2) Running script](#2-Running-script)
+  - [Linux/MacOS](#LinuxMacOS)
+  - [Microsoft Windows](#Microsoft-Windows)
+- [3) Arguments](#3-Arguments)
+  - [Supported languages ```-l```](#Supported-languages--l)
+- [Examples](#Examples)
+
 ## 1) Install script on local PC
 Script can be downloaded to PC in 2 ways:
 ### Forking GitHub repository (prefered way)
@@ -67,4 +77,4 @@ At this time those are supported languages in ATT (with their argument code)
 | C | ```c``` | ```att Program -l c``` | - |
 
 ## Examples
-Refere to [Examples](https://github.com/JakMar17/ATT---Automatic-Testing-Tool/wiki/Examples)
+Refere to [Examples](https://github.com/JakMar17/ATT---Automatic-Testing-Tool/wiki/Examples).

@@ -1,3 +1,10 @@
+- [What is my exit status?](#What-is-my-exit-status)
+- [No error exit status](#No-error-exit-status)
+- [General errors ```x```](#General-errors-x)
+- [Errors while compiling ```1x```](#Errors-while-compiling-1x)
+- [Errors in script ```9x```](#Errors-in-script-9x)
+- [General UNIX exit statuses](#General-UNIX-exit-statuses)
+
 ## What is my exit status?
 To find out with what status ATT exited use following command:
 ```bash
