@@ -60,10 +60,11 @@ Supported arguments:
 
 ### Supported languages ```-l```
 At this time those are supported languages in ATT (with there argument code)
+
 | Language | Code | Example | Notes |
 |:--------:|:----:|:-------:|-------|
 | Java | ```java``` | ```att Program``` | _default_ |
-| C | ```c``` | ```att Program -l c``` | |
+| C | ```c``` | ```att Program -l c``` | - |
 
 ## Examples
 Refere to [Examples](Examples.md).
